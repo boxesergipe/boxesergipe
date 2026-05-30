@@ -6,7 +6,7 @@ export const Route = createFileRoute("/ranking")({
   head: () => ({
     meta: [
       { title: "Ranking — CBBoxe" },
-      { name: "description", content: "Ranking oficial atualizado da Confederação Brasileira de Boxe." },
+      { name: "description", content: "Ranking oficial atualizado da FEDERAÇÃO SERGIPANA DE BOXE" },
     ],
   }),
   component: RankingPage,

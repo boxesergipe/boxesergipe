@@ -6,7 +6,7 @@ export const Route = createFileRoute("/portal-transparencia")({
   head: () => ({
     meta: [
       { title: "Portal da Transparência — CBBoxe" },
-      { name: "description", content: "Portal da Transparência da Confederação Brasileira de Boxe." },
+      { name: "description", content: "Portal da Transparência da FEDERAÇÃO SERGIPANA DE BOXE" },
     ],
   }),
   component: TransparenciaPage,

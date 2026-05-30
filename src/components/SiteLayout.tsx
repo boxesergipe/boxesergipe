@@ -21,7 +21,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
     <div className="min-h-screen flex flex-col bg-background">
       <div className="bg-brand text-brand-foreground text-xs">
         <div className="max-w-6xl mx-auto px-4 py-2 flex justify-between items-center">
-          <span className="font-semibold tracking-wide">CONFEDERAÇÃO BRASILEIRA DE BOXE</span>
+          <span className="font-semibold tracking-wide">FEDERAÇÃO SERGIPANA DE BOXE</span>
           <div className="flex items-center gap-3">
             {admin ? (
               <>
@@ -48,7 +48,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             <div className="w-12 h-12 rounded-full bg-brand text-brand-foreground flex items-center justify-center font-black text-lg">CB</div>
             <div className="leading-tight">
               <div className="font-black text-brand text-lg">CBBOXE</div>
-              <div className="text-[10px] text-muted-foreground tracking-wider">CONFEDERAÇÃO BRASILEIRA DE BOXE</div>
+              <div className="text-[10px] text-muted-foreground tracking-wider">FEDERAÇÃO SERGIPANA DE BOXE</div>
             </div>
           </Link>
           <nav className="flex items-center gap-1 text-sm font-semibold">
@@ -63,7 +63,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
 
       <footer className="bg-brand text-brand-foreground mt-12">
         <div className="max-w-6xl mx-auto px-4 py-6 text-xs text-center opacity-80">
-          © {new Date().getFullYear()} Confederação Brasileira de Boxe — Sistema interno
+          © {new Date().getFullYear()} EDERAÇÃO SERGIPANA DE BOXE— Sistema interno
         </div>
       </footer>
     </div>
